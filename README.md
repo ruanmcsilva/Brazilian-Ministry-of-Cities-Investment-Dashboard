@@ -13,6 +13,3 @@ This interactive dashboard provides a comprehensive analysis of federal investme
 * **Power BI:** Data visualization and dashboard design.
 * **Power Query (M):** Advanced ETL for data cleansing and normalization.
 * **DAX:** Implementation of complex measures (SWITCH, CALCULATE, RELATED).
-
-## 📸 Screenshots
-[Insert your pag1.jpeg, pag2.jpeg, and pag3.jpeg here]
